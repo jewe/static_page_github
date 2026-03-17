@@ -30,7 +30,7 @@ description: "Modern, fast static websites for small businesses and creatives."
     <div class="md:col-span-4">
       <div class="mx-auto max-w-xs rounded-2xl border border-slate-200 bg-slate-50 p-6">
         <div class="flex items-center gap-4">
-          <img class="h-14 w-14 rounded-full" src="/assets/avatar.svg" alt="Avatar">
+          <img class="h-14 w-14 rounded-full" src="assets/avatar.svg" alt="Avatar">
           <div>
             <div class="font-semibold">{{ site.name }}</div>
             <div class="text-sm text-slate-600">Web design + static builds</div>

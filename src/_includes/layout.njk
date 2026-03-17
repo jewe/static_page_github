@@ -23,8 +23,9 @@
     <meta name="twitter:description" content="{{ description or site.description }}">
     <meta name="twitter:image" content="{{ site.url }}/assets/og-image.svg">
 
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/styles.css">
+    <!-- Use relative asset URLs so the site works on both GitHub project pages (/REPO/) and custom domains (/) -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
   </head>
   <body class="min-h-screen bg-white text-slate-900">
     <a
