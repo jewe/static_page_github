@@ -1,0 +1,69 @@
+{
+  "lang": "en",
+  "url": "https://static-sample.jewe.net",
+  "name": "Your Name",
+  "tagline": "Modern, fast static websites",
+  "description": "I design and build clean, high-performing one-page websites for small businesses and creatives.",
+  "email": "hello@example.com",
+  "mailtoSubject": "Website inquiry",
+  "nav": [
+    { "label": "About", "href": "#about" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Process", "href": "#process" },
+    { "label": "Work", "href": "#portfolio" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "skills": ["UI Design", "Responsive Layout", "Tailwind CSS", "Eleventy", "Accessibility"],
+  "services": [
+    {
+      "title": "Static Websites",
+      "description": "Fast, SEO-friendly sites with a clean design and simple content updates."
+    },
+    {
+      "title": "Landing Pages",
+      "description": "Focused pages for campaigns and product launches with clear calls-to-action."
+    },
+    {
+      "title": "Portfolio Sites",
+      "description": "Showcase your work with tasteful typography, spacing, and image optimization."
+    }
+  ],
+  "process": [
+    {
+      "title": "Discuss",
+      "description": "We clarify goals, content, style and timeline."
+    },
+    {
+      "title": "Design",
+      "description": "Wireframe + visual design direction (mobile-first)."
+    },
+    {
+      "title": "Build",
+      "description": "Implementation with modern HTML/CSS and performance in mind."
+    },
+    {
+      "title": "Launch",
+      "description": "Deploy to GitHub Pages and connect your custom domain."
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Sample Project One",
+      "description": "Minimal landing page concept with strong typography.",
+      "url": "https://example.com",
+      "image": "",
+      "imageAlt": ""
+    },
+    {
+      "title": "Sample Project Two",
+      "description": "Portfolio concept with responsive layout and optimized images.",
+      "url": "https://example.com",
+      "image": "",
+      "imageAlt": ""
+    }
+  ],
+  "social": [
+    { "label": "GitHub", "url": "https://github.com/" },
+    { "label": "Instagram", "url": "https://instagram.com/" }
+  ]
+}
